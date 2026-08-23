@@ -1,7 +1,7 @@
 <h1 align="center">Hi, I'm Jico 👋</h1>
 
 <p align="center">
-  3rd Year BS Information Technology Student &nbsp;|&nbsp; Aspiring Full-Stack Developer
+  4th Year BS Information Technology Student &nbsp;|&nbsp; Aspiring Full-Stack Developer
 </p>
 
 ---
